@@ -159,3 +159,6 @@ vite.config.ts.timestamp-*
 # VS Code Extension Package
 *.vsix
 
+# pnpm
+pnpm-lock.yaml
+pnpm-workspace.yaml
