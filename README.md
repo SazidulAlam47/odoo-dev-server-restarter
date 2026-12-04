@@ -1,4 +1,4 @@
-# Dev Server Restarter (Odoo & Terminal)
+# Odoo Development Server Restarter
 
 **Author:** Sazidul Alam  
 **Publisher:** sazidul-alam  
