@@ -5,6 +5,10 @@
   "version": "1.2.0",
   "publisher": "SazidulAlam",
   "author": "Sazidul Alam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SazidulAlam47/dev-server-restarter.git"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -85,6 +89,7 @@
   "devDependencies": {
     "@types/node": "^20.11.0",
     "@types/vscode": "^1.80.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.20.0"
   }
 }
