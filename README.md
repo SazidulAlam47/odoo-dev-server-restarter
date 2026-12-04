@@ -2,7 +2,7 @@
 
 **Author:** Sazidul Alam  
 **Publisher:** sazidul-alam  
-**Version:** 1.2.0
+**Version:** 1.2.2
 
 A lightweight and productivity-focused extension that adds **Run (Blue)**, **Stop (Red, Ctrl+C)**, and **Restart (Green)** buttons directly to the **Editor Title Bar** (top-right of the editor) and Status Bar. Perfect for Odoo development, Python backends, Node.js servers, and WSL workflows.
 
